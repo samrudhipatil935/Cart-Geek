@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BookYourLab | Dashboard</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+
+  <!-- Custom CSS -->
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      background-color: #f8f9fa;
+    }
+
+    /* ======= TOP HEADER ======= */
+    .top-header {
+      background-color: #fff;
+      padding: 10px 0;
+      border-bottom: 1px solid #ddd;
+    }
+
+    .search-bar {
+      background-color: #f1f1f1;
+      border-radius: 25px;
+      padding-left: 15px;
+      padding-right: 10px;
+      width: 100%;
+      max-width: 600px;
+    }
+
+    .search-bar input {
+      border: none;
+      background: transparent;
+      outline: none;
+      width: 100%;
+    }
+
+    .search-bar button {
+      background: none;
+      border: none;
+      color: #007b8f;
+      font-size: 18px;
+    }
+
+    .btn-outline-primary {
+      border-radius: 25px;
+      color: #007b8f;
+      border-color: #007b8f;
+    }
+
+    .btn-outline-primary:hover {
+      background-color: #007b8f;
+      color: white;
+    }
+
+    img[alt="India"] {
+      border-radius: 3px;
+    }
+
+    /* ======= SECOND NAVBAR ======= */
+    .navbar {
+      background-color: #007b8f !important;
+    }
+
+    .navbar .nav-link {
+      color: white !important;
+      font-weight: 500;
+      margin-right: 10px;
+    }
+
+    .navbar .nav-link:hover {
+      text-decoration: underline;
+    }
+
+    .contact-info {
+      color: white;
+      font-weight: 600;
+    }
+
+    .btn-success i {
+      font-size: 18px;
+    }
+
+    @media (max-width: 992px) {
+      .search-bar {
+        max-width: 100%;
+        margin-top: 10px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- ==========================
+       TOP HEADER SECTION
+  =========================== -->
+  <header class="top-header">
+    <div class="container d-flex flex-wrap align-items-center justify-content-between">
+
+      <!-- Logo -->
+      <div class="d-flex align-items-center mb-2 mb-lg-0">
+        <img src="bookur lab.png" alt="BookYourLab" class="me-3">
+      </div>
+
+      <!-- Search Bar -->
+      <div class="search-bar d-flex align-items-center mb-2 mb-lg-0">
+        <input type="text" placeholder="Search For Diagnostic Tests / Health Checkup / Scan">
+        <button><i class="bi bi-mic"></i></button>
+      </div>
+
+      <!-- Right Section -->
+      <div class="d-flex align-items-center mt-2 mt-lg-0">
+        <img src="https://flagcdn.com/w20/in.png" alt="India" class="me-2">
+        <span class="me-3">Hello, <a href="#" class="text-decoration-none text-primary fw-semibold">Sign In</a></span>
+        <span class="me-3"><i class="bi bi-geo-alt"></i> <strong>Mumbai</strong></span>
+        <button class="btn btn-outline-primary me-3"><i class="bi bi-upload"></i> Upload Prescription</button>
+      </div>
+
+    </div>
+  </header>
+
+  <!-- ==========================
+       SECOND NAVBAR SECTION
+  =========================== -->
+  <nav class="navbar navbar-expand-lg navbar-dark">
+    <div class="container">
+
+      <!-- Left Menu Button -->
+      <button class="btn btn-outline-light me-3"><i class="bi bi-list"></i></button>
+
+      <!-- Navbar Links -->
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarMenu">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link active" href="#">Diagnostic Tests</a></li>
+
+          <!-- Make Preventive Health Check clickable -->
+          <li class="nav-item">
+            <a class="nav-link" href="preventive.html">Preventive Health Check</a>
+          </li>
+
+          <li class="nav-item"><a class="nav-link" href="#">Health Scan</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Deal Of The Day</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Subscription</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">COVID-19</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Customer Service</a></li>
+        </ul>
+      </div>
+
+      <!-- Contact -->
+      <div class="d-flex align-items-center">
+        <button class="btn btn-success me-2"><i class="bi bi-whatsapp"></i></button>
+        <span class="contact-info">(+91) 9090 666 333</span>
+      </div>
+
+    </div>
+  </nav>
+
+  <!-- ==========================
+       SAMPLE BODY CONTENT
+  =========================== -->
+  <section class="p-5 text-center">
+    <h2>Welcome to BookYourLab</h2>
+    <p>This is your main dashboard page.</p>
+    <p>Click “Preventive Health Check” in the top menu to open another page.</p>
+  </section>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
